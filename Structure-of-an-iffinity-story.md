@@ -24,7 +24,7 @@ A snippet is nothing more than an HTML tag with the following structure:
 
 An exhaustive list of all possible snippet attributes follows:
  - `name`: The name of the snippet. Must be unique throughout the story. This attribute is **required** for every snippet.
- - `tags`: A list of space-separated tags for the snippet. See the [tags](The tag system) page for more information. This attribute is not required.
+ - `tags`: A list of space-separated tags for the snippet. See the [tags](the-tag-system) page for more information. This attribute is not required.
  - `scripts`: A list of space-separated JavaScript files that will run every time the snippet is shown. The scripts will run **in the order the are listed**. This attribute is not required.
  - `styles`: A list of space-separated CSS files to be applied on this snippet. The styles will be applied **in the order the are listed**. This attribute is not required.
  - `start`: This attribute indicates that the snippet is **the entry point** of the story (i.e., the first "page" the player will see). In every story, **exactly one snippet must have this attribute**.
