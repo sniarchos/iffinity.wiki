@@ -1,5 +1,3 @@
-<strong>WIKI UNDER DEVELOPMENT</strong>
-
 iffinity is an extremely minimal, command-line engine for browser-based interactive fiction.
 
 It is heavily inspired by [Twine](https://twinery.org/), and especially by its [Snowman](https://videlais.github.io/snowman/#/) story format.
