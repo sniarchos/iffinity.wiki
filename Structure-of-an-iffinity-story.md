@@ -2,15 +2,19 @@ Heavily inspired by [Twine](https://twinery.org/) and its [Snowman](https://vide
 
 For some examples of iffinity projects, see the [examples folder](https://github.com/zehanort/iffinity/tree/main/examples).
 
-# Project structure
+### Project structure
 
 An iffinity project is a *directory* in your file system. In this directory, you can organize your story in one or more files, spread out in any number of subdirectories you want.
 
 The iffinity compiler takes into account only the files with `.html`, `.htm` and `.ejs` extensions, anywhere under the project root directory; it parses these files, and compiles the snippets it finds into an output HTML.
 
-# File structure
+### File structure
 
-Each file in an iffinity project is essentially an HTML file. In each such file, the author can define one or more snippets. A snippet is nothing more than an HTML tag with the following structure:
+Each file in an iffinity project is essentially an HTML file. In each such file, the author can define one or more snippets.
+
+### Snippet structure
+
+A snippet is nothing more than an HTML tag with the following structure:
 
 ```
 <snippet name="A Snippet" tags="TAG1 TAG2" scripts="a-script.js" styles="a-style.css" start>
