@@ -1,6 +1,4 @@
-# iffinity
-
-## A minimal engine for browser-based interactive fiction, with iffinite possibilities!
+# Introduction
 
 iffinity is an extremely minimal, command-line engine for browser-based interactive fiction.
 
