@@ -1,0 +1,1 @@
+Heavily inspired by [Twine](https://twinery.org/) and its [Snowman](https://videlais.github.io/snowman/#/) story format, every iffinity Story is made out of **Snippets** (the same as Twine's passages, but "snippets" sounds more minimal).
